@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://marketmage.io">Website</a> ·
-  <a href="https://github.com/MarketMage/plugin">Plugin</a> ·
+  <a href="https://github.com/MarketMage/marketmage-plugins">Plugin</a> ·
   <a href="https://marketmage.io/start/">Getting started</a> ·
   <a href="mailto:support@marketmage.io">Support</a>
 </p>
@@ -36,12 +36,12 @@ Amazon, eBay, Etsy, Walmart, Target, TikTok Shop, Shopify stores, ad libraries, 
 
 ### Install
 
-**On claude.ai or in the Claude desktop app:** open **Customize → Plugins**, click **Add → Add marketplace → Add from a repository**, type `MarketMage/plugin` and click **Sync**, then open **MarketMage** and click **Add**.
+**On claude.ai or in the Claude desktop app:** open **Customize → Plugins**, click **Add → Add marketplace → Add from a repository**, type `MarketMage/marketmage-plugins` and click **Sync**, then open **MarketMage** and click **Add**.
 
 **In Claude Code:**
 
 ```
-/plugin marketplace add MarketMage/plugin
+/plugin marketplace add MarketMage/marketmage-plugins
 /plugin install marketmage@marketmage
 ```
 

@@ -6,4 +6,4 @@ Please email **security@marketmage.io** with what you found and how to reproduce
 
 Security reports are acknowledged within **one business day**, and we keep you updated until it's fixed.
 
-Each repository's own `SECURITY.md`, where there is one, describes its scope and threat model. The plugin's is in [MarketMage/plugin](https://github.com/MarketMage/plugin/blob/main/SECURITY.md).
+Each repository's own `SECURITY.md`, where there is one, describes its scope and threat model. The plugin's is in [MarketMage/marketmage-plugins](https://github.com/MarketMage/marketmage-plugins/blob/main/SECURITY.md).
